@@ -1,5 +1,5 @@
 streamlit
-yfinance
+yfinance as yf
 numpy
 pandas
 scipy
